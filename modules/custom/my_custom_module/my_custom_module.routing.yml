@@ -1,0 +1,7 @@
+my_custom_module.hello:
+  path: "/hello-world"
+  defaults:
+    _controller: '\Drupal\my_custom_module\Controller\MyCustomController::hello'
+    _title: "Hello World"
+  requirements:
+    _permission: "access content"

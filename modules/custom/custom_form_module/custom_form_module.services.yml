@@ -1,0 +1,8 @@
+services:
+  # Custom service का machine name
+  custom_form_module.custom_service:
+    # Class का नाम (Namespace के साथ)
+    class: Drupal\custom_form_module\Service\CustomFormService
+
+    # Dependencies (Drupal के core services inject करने के लिए)
+    arguments: ["@messenger"]

@@ -1,0 +1,13 @@
+# Route का machine name
+custom_form_module.form:
+  # Path (URL) जहां form दिखेगा
+  path: "/custom-form"
+
+  # कौन सा form class use होगा
+  defaults:
+    _form: '\Drupal\custom_form_module\Form\CustomForm'
+    _title: "Custom Form Example"
+
+  # Permission (किस user को access है)
+  requirements:
+    _permission: "access custom form"

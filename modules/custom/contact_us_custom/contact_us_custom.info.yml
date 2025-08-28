@@ -1,0 +1,7 @@
+name: "Custom Contact Us"
+type: module
+description: "Provides a custom Contact Us form."
+core_version_requirement: ^10
+package: Custom
+dependencies:
+  - drupal:contact

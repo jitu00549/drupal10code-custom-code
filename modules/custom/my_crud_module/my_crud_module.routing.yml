@@ -1,0 +1,43 @@
+# List page
+my_crud_module.list:
+  path: "/crud-list"
+  defaults:
+    _controller: '\Drupal\my_crud_module\Controller\CrudController::list'
+    _title: "CRUD List"
+  requirements:
+    _permission: "access crud page"
+
+# Add record
+my_crud_module.add:
+  path: "/crud-add"
+  defaults:
+    _form: '\Drupal\my_crud_module\Form\CrudForm'
+    _title: "Add Record"
+  requirements:
+    _permission: "access crud page"
+
+# Edit record
+my_crud_module.edit:
+  path: "/crud-edit/{id}"
+  defaults:
+    _form: '\Drupal\my_crud_module\Form\CrudForm'
+    _title: "Edit Record"
+  requirements:
+    _permission: "access crud page"
+  options:
+    parameters:
+      id:
+        type: integer
+
+# Delete record
+my_crud_module.delete:
+  path: "/crud-delete/{id}"
+  defaults:
+    _controller: '\Drupal\my_crud_module\Controller\CrudController::delete'
+    _title: "Delete Record"
+  requirements:
+    _permission: "access crud page"
+  options:
+    parameters:
+      id:
+        type: integer

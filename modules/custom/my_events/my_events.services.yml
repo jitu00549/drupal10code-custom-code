@@ -1,0 +1,5 @@
+services:
+  my_events.user_login_subscriber:
+    class: Drupal\my_events\EventSubscriber\UserLoginSubscriber
+    tags:
+      - { name: event_subscriber }

@@ -1,0 +1,4 @@
+services:
+  custom_db_block.db_service:
+    class: Drupal\custom_db_block\Service\CustomDBService
+    arguments: ["@database"]

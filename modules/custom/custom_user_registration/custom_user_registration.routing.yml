@@ -1,0 +1,7 @@
+custom_user_registration.form:
+  path: "/custom-register"
+  defaults:
+    _form: '\Drupal\custom_user_registration\Form\RegistrationForm'
+    _title: "Custom User Registration"
+  requirements:
+    _permission: "access content"

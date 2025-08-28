@@ -1,0 +1,7 @@
+my_custom_form.display:
+  path: "/custom-form"
+  defaults:
+    _form: '\Drupal\my_custom_form\Form\CustomForm'
+    _title: "Custom Form"
+  requirements:
+    _permission: "access content"

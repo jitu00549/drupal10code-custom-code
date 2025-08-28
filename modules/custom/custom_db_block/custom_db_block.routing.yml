@@ -1,0 +1,7 @@
+custom_db_block.list:
+  path: "/custom-db-data"
+  defaults:
+    _controller: '\Drupal\custom_db_block\Controller\CustomDBController::listData'
+    _title: "Custom DB Table"
+  requirements:
+    _permission: "access content"

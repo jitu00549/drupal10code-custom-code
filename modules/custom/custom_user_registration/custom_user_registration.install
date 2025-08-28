@@ -1,0 +1,22 @@
+<?php
+
+/**
+ * @file
+ * Install hooks for Custom User Registration module.
+ */
+
+/**
+ * Implements hook_install().
+ */
+function custom_user_registration_install() : void {
+  // इंस्टॉल के समय कोई भी इनीशियल सेटअप (जैसे config) यहाँ कर सकते हैं।
+  \Drupal::logger('custom_user_registration')->notice('Custom User Registration module installed.');
+}
+
+/**
+ * Implements hook_uninstall().
+ */
+function custom_user_registration_uninstall() : void {
+  // अनइंस्टॉल के समय क्लीनअप, अगर कुछ सेव किया है तो हटाएँ।
+  \Drupal::logger('custom_user_registration')->notice('Custom User Registration module uninstalled.');
+}

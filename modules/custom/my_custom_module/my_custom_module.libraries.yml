@@ -1,0 +1,7 @@
+hello_alert:
+  version: 1.x
+  js:
+    js/hello_alert.js: {}
+  dependencies:
+    - core/drupal
+    - core/jquery

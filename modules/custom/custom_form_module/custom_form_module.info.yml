@@ -1,0 +1,19 @@
+# Module का नाम
+name: "Custom Form Module"
+
+# Module का type
+type: module
+
+# Module का description
+description: "Provides a custom form example with service and dependencies."
+
+# Package (Drupal admin UI में Custom category में दिखेगा)
+package: Custom
+
+# Drupal core version requirement (Drupal 10 support)
+core_version_requirement: ^10
+
+# Dependencies (कौन से module इसको चलाने के लिए चाहिए)
+dependencies:
+  - drupal:user
+  - drupal:system

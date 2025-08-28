@@ -1,0 +1,4 @@
+access hello page:
+  title: "Access Hello World Page"
+  description: "Allow users to view the Hello World page"
+  restrict access: true

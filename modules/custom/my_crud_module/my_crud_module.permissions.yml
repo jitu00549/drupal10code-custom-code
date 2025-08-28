@@ -1,0 +1,4 @@
+access crud page:
+  title: "Access CRUD pages"
+  description: "Allow users to access CRUD module pages"
+  restrict access: true

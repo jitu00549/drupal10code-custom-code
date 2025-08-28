@@ -1,0 +1,5 @@
+name: "My Custom Form"
+type: module
+description: "Custom responsive form with 5 fields and animations."
+core_version_requirement: ^10
+package: Custom

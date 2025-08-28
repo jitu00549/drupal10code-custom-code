@@ -1,0 +1,6 @@
+# Permission का machine name
+access custom form:
+  # Permission का title (Admin UI में दिखेगा)
+  title: "Access Custom Form"
+  # Permission का description
+  description: "Allow users to access the custom form page."

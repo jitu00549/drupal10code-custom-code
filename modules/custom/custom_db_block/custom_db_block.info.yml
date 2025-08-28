@@ -1,0 +1,7 @@
+name: "Custom DB Block"
+type: module
+description: "Custom block that fetches data from DB."
+core_version_requirement: ^10
+package: Custom
+dependencies:
+  - drupal:block

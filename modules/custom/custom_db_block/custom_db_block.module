@@ -1,0 +1,13 @@
+<?php
+
+/**
+ * Implements hook_theme().
+ */
+function custom_db_block_theme($existing, $type, $theme, $path) {
+  return [
+    'node_field_data' => [
+      'variables' => ['data' => []],
+      'template' => 'custom-db-table',
+    ],
+  ];
+}

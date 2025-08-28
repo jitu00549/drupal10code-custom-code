@@ -1,0 +1,18 @@
+# Main navigation (साइट के टॉप/मुख्य मेनू में लिंक)
+custom_user_registration.main_link:
+  title: "Register"
+  description: "Create a new account."
+  route_name: custom_user_registration.form
+  menu_name: main
+  weight: 0
+
+# Admin > People के नीचे एक लिंक (optional)
+custom_user_registration.admin_link:
+  title: "Custom Registration (Preview)"
+  description: "Open the custom registration form."
+  route_name: custom_user_registration.form
+  parent: system.admin_people
+  weight: 10
+  options:
+    attributes:
+      target: _blank

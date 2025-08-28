@@ -1,0 +1,10 @@
+name: "Custom User Registration"
+type: module
+description: "Provides a custom user registration form with email notification."
+core_version_requirement: "^10 || ^11"
+package: "Custom"
+# Dependencies (डिपेन्डेन्सीज़):
+dependencies:
+  - drupal:user
+  - drupal:system
+  # (Optional) अगर आप मेलिंग के लिए डिफ़ॉल्ट मेल मैनेजर का प्रयोग कर रहे हैं तो अलग dependency की जरूरत नहीं।

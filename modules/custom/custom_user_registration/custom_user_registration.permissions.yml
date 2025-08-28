@@ -1,0 +1,5 @@
+# Admin-only permission (सेटिंग/रिपोर्ट आदि के लिए उपयोग कर सकते हैं)
+administer custom user registration:
+  title: "Administer Custom User Registration"
+  description: "Manage settings related to Custom User Registration module."
+  restrict access: true

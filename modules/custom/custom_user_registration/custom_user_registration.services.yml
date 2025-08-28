@@ -1,0 +1,4 @@
+services:
+  custom_user_registration.registration_service:
+    class: Drupal\custom_user_registration\Service\UserRegistrationService
+    arguments: ["@plugin.manager.mail", "@messenger"]

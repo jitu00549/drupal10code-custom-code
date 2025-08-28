@@ -1,0 +1,6 @@
+name: "Student CRUD"
+type: module
+description: "Simple base module for Student CRUD example."
+core_version_requirement: ^10
+package: Custom
+version: 1.0

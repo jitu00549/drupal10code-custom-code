@@ -1,0 +1,34 @@
+<?php
+
+/**
+ * @file
+ * Main module file for Custom User Registration.
+ */
+
+use Drupal\Core\Mail\MailFormatHelper;
+
+/**
+ * Implements hook_mail().
+ *
+ * मेल का subject/body यहाँ डिफाइन करें। Service `mail.manager` इसे कॉल करेगा।
+ */
+function custom_user_registration_mail(string $key, &$message, $params) : void {
+  switch ($key) {
+    case 'welcome':
+      $account = $params['account'] ?? NULL;
+      $to = $message['to'];
+      $username = $account ? $account->getAccountName() : '';
+
+      $subject = t('Welcome to @site', ['@site' => \Drupal::config('system.site')->get('name')]);
+      $body = [
+        t('Hi @name,', ['@name' => $username]),
+        t('Your account has been created successfully.'),
+        t('You can now log in using your email and password.'),
+      ];
+
+      $message['subject'] = $subject;
+      // Ensure plain text formatting.
+      $message['body'] = MailFormatHelper::wrapMail(implode("\n\n", $body));
+      break;
+  }
+}

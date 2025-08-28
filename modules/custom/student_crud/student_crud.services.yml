@@ -1,0 +1,4 @@
+services:
+  student_crud.student_service:
+    class: Drupal\student_crud\Service\StudentService
+    arguments: ["@database"]

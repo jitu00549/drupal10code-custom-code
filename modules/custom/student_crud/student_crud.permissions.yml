@@ -1,0 +1,7 @@
+student_crud.view_students:
+  title: "View student list"
+  description: "Allows users to view the student list."
+
+student_crud.add_students:
+  title: "Add students"
+  description: "Allows users to add new students."

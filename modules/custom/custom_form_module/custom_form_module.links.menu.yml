@@ -1,0 +1,8 @@
+# Main Navigation (frontend menu) में form link add करना
+
+custom_form_module.form_main_menu:
+  title: "Custom Form" # menu में दिखने वाला नाम
+  description: "Open the custom form" # hover पर दिखेगा
+  route_name: custom_form_module.form # आपका routing.yml में define किया हुआ route
+  parent: system.main # इसे main navigation menu में डालना है
+  weight: 0 # order control (low = ऊपर, high = नीचे)

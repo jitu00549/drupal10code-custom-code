@@ -1,0 +1,10 @@
+my_custom_module.hello_main_menu:
+  title: "Hello World"
+  description: "Link to my custom hello world page"
+  route_name: my_custom_module.hello
+  menu_name: main
+  weight: 0
+  parent: ""
+  options:
+    attributes:
+      target: "_blank"

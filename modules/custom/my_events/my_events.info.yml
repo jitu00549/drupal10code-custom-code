@@ -1,0 +1,5 @@
+name: "My Events"
+type: module
+description: "Example of Event Subscriber for user login."
+core_version_requirement: ^10
+package: Custom

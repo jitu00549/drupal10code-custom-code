@@ -1,0 +1,6 @@
+name: "My Custom Module"
+type: module
+description: "This is a custom module example."
+core_version_requirement: ^10
+package: Custom
+dependencies: []

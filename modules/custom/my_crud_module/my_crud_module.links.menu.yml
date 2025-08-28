@@ -1,0 +1,6 @@
+my_crud_module.list_menu:
+  title: "CRUD List"
+  route_name: my_crud_module.list
+  menu_name: main
+  weight: 0
+  parent: ""

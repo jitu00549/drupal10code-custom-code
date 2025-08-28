@@ -1,0 +1,15 @@
+student_crud.student_list:
+  path: "/student-crud"
+  defaults:
+    _controller: '\Drupal\student_crud\Controller\StudentController::list'
+    _title: "All Student List"
+  requirements:
+    _permission: "student_crud.view_students"
+
+student_crud.student_add:
+  path: "/student-crud/add"
+  defaults:
+    _form: '\Drupal\student_crud\Form\StudentAddForm'
+    _title: "Add Student"
+  requirements:
+    _permission: "student_crud.view_students"

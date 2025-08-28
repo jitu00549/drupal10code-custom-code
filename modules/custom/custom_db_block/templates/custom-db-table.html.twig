@@ -1,0 +1,23 @@
+<table class="custom-db-table">
+  <thead>
+    <tr>
+      <th>ID updates </th>
+      <th>Title node  </th>
+     
+    </tr>
+  </thead>
+  <tbody>
+    {% if data|length > 0 %}
+      {% for row in data %}
+        <tr>
+          <td>{{ row.nid }}</td>
+          <td>{{ row.title }}</td>
+        </tr>
+      {% endfor %}
+    {% else %}
+      <tr>
+        <td colspan="3">No data available</td>
+      </tr>
+    {% endif %}
+  </tbody>
+</table>
